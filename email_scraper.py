@@ -12,8 +12,10 @@ This script only visits public pages, respects robots.txt, and does not bypass a
 import argparse
 import csv
 import logging
+import os
 import re
 import time
+from datetime import datetime, timezone
 from urllib.parse import urljoin, urlparse, unquote
 from urllib.robotparser import RobotFileParser
 
@@ -232,13 +234,50 @@ def scrape_company(session, company, max_pages=5, delay=1.5):
     }
 
 
-def write_csv(rows, path):
-    fields = ["company_name", "website", "domain", "emails", "email_count", "consent"]
-    with open(path, "w", newline="", encoding="utf-8-sig") as file:
+EMAIL_FIELDS = ["company_name", "website", "domain", "emails", "email_count", "consent"]
+HISTORY_FIELDS = ["company_name", "website", "domain", "emails", "email_count",
+                  "contact_pages_checked", "scraping_status", "processed_at"]
+
+
+def read_rows(path):
+    if not os.path.exists(path):
+        return []
+    with open(path, newline="", encoding="utf-8-sig") as file:
+        return list(csv.DictReader(file))
+
+
+def company_keys(row):
+    """Identifiers used to recognise a company that was already processed."""
+    keys = set()
+    domain = clean(row.get("domain")) or (get_domain(normalize_url(row.get("website"))) if row.get("website") else "")
+    if domain:
+        keys.add("d:" + domain.lower())
+    name = clean(row.get("name") or row.get("company_name"))
+    if name and name.lower() != "name":
+        keys.add("n:" + name.lower())
+    return keys
+
+
+def write_atomic(path, fields, rows):
+    tmp = path + ".tmp"
+    with open(tmp, "w", newline="", encoding="utf-8-sig") as file:
         writer = csv.DictWriter(file, fieldnames=fields, extrasaction="ignore")
         writer.writeheader()
-        # Consent is left blank on purpose; mark "yes" manually for recipients you choose.
-        writer.writerows({**row, "consent": ""} for row in rows if row["emails"])
+        writer.writerows(rows)
+    os.replace(tmp, path)
+
+
+def append_results(results, output_path, history_path):
+    """Keep existing rows (including consent edits) and add only the new results."""
+    now = datetime.now(timezone.utc).isoformat()
+    write_atomic(history_path, HISTORY_FIELDS,
+                 read_rows(history_path) + [{**r, "processed_at": now} for r in results])
+    existing = read_rows(output_path)
+    seen = set().union(*(company_keys(r) for r in existing)) if existing else set()
+    # Consent is left blank on purpose; mark "yes" manually for recipients you choose.
+    new_rows = [{**r, "consent": ""} for r in results if r["emails"] and not company_keys(r) & seen]
+    write_atomic(output_path, EMAIL_FIELDS, existing + new_rows)
+    return new_rows
 
 
 def main():
@@ -247,10 +286,17 @@ def main():
     parser.add_argument("-o", "--output", default="company_emails.csv", help="Output email CSV")
     parser.add_argument("--max-pages", type=int, default=5, help="Maximum same-site pages to check per company")
     parser.add_argument("--delay", type=float, default=1.5, help="Delay between page requests in seconds")
+    parser.add_argument("--history", default="email_scrape_history.csv",
+                        help="Record of companies already processed (with or without emails)")
     args = parser.parse_args()
 
-
-    companies = load_companies(args.input)
+    done = set()
+    for row in read_rows(args.history) + read_rows(args.output):
+        done |= company_keys(row)
+    all_companies = [c for c in load_companies(args.input) if company_keys(c)]
+    companies = [c for c in all_companies if not company_keys(c) & done]
+    log.info("%d companies in %s, %d already processed, %d new to process",
+             len(all_companies), args.input, len(all_companies) - len(companies), len(companies))
     session = make_session()
     results = []
     for index, company in enumerate(companies, 1):
@@ -268,16 +314,18 @@ def main():
         log.info("%s: %s", name, result["scraping_status"])
         time.sleep(args.delay)
 
-    write_csv(results, args.output)
+    new_rows = append_results(results, args.output, args.history)
     found_companies = sum(bool(row["emails"]) for row in results)
     total_emails = len({email for row in results for email in row["emails"].split(";") if email})
     failed = sum(row["scraping_status"] in ("error", "website_unavailable_or_blocked") for row in results)
     print("\n--- Summary ---")
-    print(f"Companies processed : {len(results)}")
+    print(f"Skipped (already processed): {len(all_companies) - len(companies)}")
+    print(f"New companies processed : {len(results)}")
     print(f"Companies with emails: {found_companies}")
     print(f"Unique emails collected: {total_emails}")
     print(f"Companies with no email: {len(results) - found_companies}")
     print(f"Failed websites: {failed}")
+    print(f"Rows added to {args.output}: {len(new_rows)}")
     print(f"Output CSV: {args.output}")
 
 

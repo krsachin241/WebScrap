@@ -254,10 +254,22 @@ def get_next_page(html, current_url):
             if label in ("next", "next »", "next ›", "»", "›", ">", "next page") or "next" in aria:
                 link = a
                 break
+    if not link:
+        link = numbered_page_link(soup, current_url)
     if not link or link["href"].startswith(("#", "javascript:")):
         return None
     nxt = urljoin(current_url, link["href"])
     return nxt if nxt != current_url else None
+
+
+def numbered_page_link(soup, current_url):
+    """For pagers with only page numbers (1 2 3 … 16), find the link to the next number."""
+    m = re.search(r"(?:/page/|[?&](?:page|paged|p|pg)=)(\d+)", current_url, re.I)
+    want = str(int(m.group(1)) + 1 if m else 2)
+    for a in soup.find_all("a", href=True):
+        if clean(a.get_text(" ")) == want and want in a["href"]:
+            return a
+    return None
 
 
 def dedupe_key(rec):
@@ -298,12 +310,34 @@ def scrape_all_companies(start_url, max_pages=100, delay=2.0):
     return all_records, list(unique.values())
 
 
+def load_existing(path):
+    if not os.path.exists(path):
+        return []
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        # Skip blank rows and header lines repeated by older append-mode runs.
+        return [{k: (r.get(k) or "") for k in FIELDS} for r in csv.DictReader(f)
+                if r.get("name") and r.get("name") != "name"]
+
+
 def save_to_csv(records, path):
+    """Keep existing rows and add only companies not already in the file. Returns the new ones."""
+    existing = load_existing(path)
+    seen = {dedupe_key(r) for r in existing}
+    new = []
+    for rec in records:
+        key = dedupe_key(rec)
+        if key not in seen:
+            seen.add(key)
+            new.append(rec)
+    tmp = path + ".tmp"
     # utf-8-sig adds a BOM so Excel detects UTF-8 correctly.
-    with open(path, "w", newline="", encoding="utf-8-sig") as f:
+    with open(tmp, "w", newline="", encoding="utf-8-sig") as f:
         writer = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
         writer.writeheader()
-        writer.writerows(records)
+        writer.writerows(existing)
+        writer.writerows(new)
+    os.replace(tmp, path)
+    return new
 
 
 def main():
@@ -318,11 +352,13 @@ def main():
     all_records, unique = scrape_all_companies(args.url, args.max_pages, args.delay)
     if not unique:
         log.error("No companies found. The list may be loaded by JavaScript or require login.")
-    save_to_csv(unique, args.output)
+    new = save_to_csv(unique, args.output)
 
     print("\n--- Summary ---")
     print(f"Total companies scraped : {len(all_records)}")
     print(f"Total unique companies  : {len(unique)}")
+    print(f"New companies added     : {len(new)}")
+    print(f"Already in CSV (kept)   : {len(unique) - len(new)}")
     print(f"Pages processed         : {stats['pages']}")
     print(f"Failed requests         : {stats['failed']}")
     print(f"CSV file                : {os.path.abspath(args.output)}")
