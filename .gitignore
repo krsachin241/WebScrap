@@ -1,0 +1,24 @@
+````.env
+venv/
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Scraped data
+*.csv
+*.xlsx
+
+# Logs
+*.log
+
+# Mac files
+.DS_Store
