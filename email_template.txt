@@ -1,6 +1,6 @@
 Hi {contact_name},
 
-I'm Sachin Kumar, a Python/Django developer currently interning at Qube Cinema, and I'd love to bring that experience to {company_name}.
+I'm XYZ, a Python/Django developer currently interning at ABCD, and I'd love to bring that experience to {company_name}.
 
 A few things I've delivered:
 - Cut dashboard latency from 60s to 250ms by optimising Django REST APIs
@@ -12,7 +12,6 @@ I work with Python, Django/DRF, PostgreSQL, Redis and AWS, have solved 400+ DSA 
 If you have an opening for a Backend or Python Developer role, I'd welcome a quick 10-minute call. My resume is attached for your reference.
 
 Best regards,
-Sachin Kumar
-+91 82195 36331 | {sender_email}
+XYz
++91 ########## | {sender_email}
 
-If this isn't relevant, just reply and I won't follow up.
