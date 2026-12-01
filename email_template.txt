@@ -1,17 +1,17 @@
-Hi {contact_name},
+Hi Team,
 
-I'm XYZ, a Python/Django developer currently interning at ABCD, and I'd love to bring that experience to {company_name}.
+I'm Sachin Kumar, a Python/Django developer currently interning at Qube Cinema, and I'd love to bring that experience to {company_name}.
 
 A few things I've delivered:
 - Cut dashboard latency from 60s to 250ms by optimising Django REST APIs
-- Built an ML-driven occupancy validation system to detect ticketing fraud
+- Improved ML efficiency by 12% via multi-core optimization and selective bounding box processing
 - Automated ML training, seat mapping and backups, saving about 40 hours a month
 
-I work with Python, Django/DRF, PostgreSQL, Redis and AWS, have solved 400+ DSA problems, and am completing my B.Tech (ECE, CGPA 8.2) in 2026.
+I work with Python, Django/DRF, PostgreSQL, Redis and AWS, have a strong foundation in Data Structures and Algorithms, and am completing my B.Tech (ECE, CGPA 8.2) in 2026.
 
-If you have an opening for a Backend or Python Developer role, I'd welcome a quick 10-minute call. My resume is attached for your reference.
+If there's an opening that matches my experience, I'd be glad to connect for a quick 10-minute call. My resume is attached, and I look forward to hearing from you.
 
 Best regards,
-XYz
-+91 ########## | {sender_email}
+Sachin Kumar
++91 8219536331 | krsachin241@gmail.com
 

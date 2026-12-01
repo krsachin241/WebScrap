@@ -10,6 +10,7 @@ Optional columns: website,contact_name
 """
 import argparse
 import csv
+import json
 import mimetypes
 import os
 import re
@@ -27,7 +28,7 @@ load_dotenv()
 
 
 EMAIL_RE = re.compile(r"^[^\s@]+@[^\s@]+\.[^\s@]+$")
-INPUT_DEFAULT = "company_emails.csv"
+INPUT_DEFAULT = "companies_with_email.json"
 LOG_DEFAULT = "email_log.csv"
 
 LOG_FIELDS = ["timestamp_utc", "company_name", "email", "status", "detail"]
@@ -46,6 +47,35 @@ def load_csv(path):
                     row["email"] = address
                     expanded.append(row)
     return expanded
+
+
+def load_json(path):
+    """Read a JSON list of companies; each may have an "emails" list (or string) and optional "consent"."""
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    if isinstance(data, dict):
+        data = data.get("companies") or data.get("data") or [data]
+    expanded = []
+    for item in data:
+        if not isinstance(item, dict):
+            continue
+        raw = item.get("emails") or item.get("email") or []
+        addresses = raw if isinstance(raw, list) else re.split(r"[;,\s]+", str(raw))
+        contacts = [c for c in item.get("contacts") or [] if isinstance(c, dict) and c.get("name")]
+        for address in addresses:
+            address = str(address).strip().lower()
+            if address:
+                expanded.append({
+                    "company_name": item.get("company_name", ""),
+                    "website": item.get("website", ""),
+                    "contact_name": item.get("contact_name") or (contacts[0]["name"] if contacts else ""),
+                    "consent": str(item.get("consent", "")),
+                    "email": address,
+                })
+    return expanded
+
+
+def load_rows(path):
+    return load_json(path) if str(path).lower().endswith(".json") else load_csv(path)
 
 
 
@@ -85,7 +115,7 @@ def build_message(row, sender_name, sender_email, subject, template, attachment=
     msg = EmailMessage()
     msg["From"] = f"{sender_name} <{sender_email}>"
     msg["To"] = row["email"].strip()
-    msg["Subject"] = subject
+    msg["Subject"] = subject.replace("{company_name}", company)
     msg.set_content(body)
     if attachment:
         ctype, _ = mimetypes.guess_type(attachment.name)
@@ -96,13 +126,35 @@ def build_message(row, sender_name, sender_email, subject, template, attachment=
 
 
 
+def connect_smtp(host, port, user, password, attempts=3):
+    """Port 465 uses implicit SSL; other ports (e.g. 587) use STARTTLS."""
+    context = ssl.create_default_context()
+    for attempt in range(1, attempts + 1):
+        try:
+            if port == 465:
+                server = smtplib.SMTP_SSL(host, port, context=context, timeout=30)
+            else:
+                server = smtplib.SMTP(host, port, timeout=30)
+                server.starttls(context=context)
+            server.login(user, password)
+            return server
+        except smtplib.SMTPAuthenticationError as e:
+            raise SystemExit(f"SMTP login failed: check SMTP_EMAIL / SMTP_APP_PASSWORD ({e})")
+        except (OSError, smtplib.SMTPException) as e:
+            print(f"SMTP connection attempt {attempt}/{attempts} failed: {e}")
+            if attempt < attempts:
+                time.sleep(5 * attempt)
+    raise SystemExit(f"Could not connect to {host}:{port}. Check your network/VPN, "
+                     "or set SMTP_PORT=587 in .env and try again.")
+
+
 def main():
     ap = argparse.ArgumentParser(description="Consent-based CSV email sender (dry-run by default).")
-    ap.add_argument("--input", default=INPUT_DEFAULT, help="Input CSV path")
+    ap.add_argument("--input", default=INPUT_DEFAULT, help="Input CSV or JSON path")
     ap.add_argument("--log", default=LOG_DEFAULT, help="Email history CSV")
     ap.add_argument("--send", action="store_true", help="Actually send (otherwise dry-run)")
-    ap.add_argument("--limit", type=int, default=5, help="Maximum emails to send in this run")
-    ap.add_argument("--delay", type=float, default=10, help="Seconds between emails")
+    ap.add_argument("--limit", type=int, default=2, help="Maximum emails to send in this run")
+    ap.add_argument("--delay", type=float, default=5, help="Seconds between emails")
     ap.add_argument("--subject", default=os.getenv("EMAIL_SUBJECT", "Introduction"))
     ap.add_argument("--template", default="email_template.txt")
     ap.add_argument("--resume", default=os.getenv("RESUME_PATH", "resume.pdf"),
@@ -119,7 +171,7 @@ def main():
     smtp_host = os.getenv("SMTP_HOST", "smtp.gmail.com")
     smtp_port = int(os.getenv("SMTP_PORT", "465"))
 
-    rows = load_csv(args.input)
+    rows = load_rows(args.input)
     sent_before = load_sent(args.log)
     template = Path(args.template).read_text(encoding="utf-8") if Path(args.template).exists() else (
         "Hello {contact_name},\n\nI am reaching out to {company_name} with a brief introduction. "
@@ -146,15 +198,16 @@ def main():
 
     eligible = eligible[:max(0, args.limit)]
     print(f"Eligible recipients: {len(eligible)} | mode={'SEND' if args.send else 'DRY RUN'}")
+    if not eligible:
+        print(f"Nothing to send. See skip reasons in {Path(args.log).resolve()}")
+        return
 
     if args.send and (not sender_email or not smtp_password):
         raise SystemExit("Set SMTP_EMAIL and SMTP_APP_PASSWORD environment variables before sending.")
 
     server = None
     if args.send:
-        context = ssl.create_default_context()
-        server = smtplib.SMTP_SSL(smtp_host, smtp_port, context=context, timeout=30)
-        server.login(sender_email, smtp_password)
+        server = connect_smtp(smtp_host, smtp_port, sender_email, smtp_password)
 
     try:
         for i, row in enumerate(eligible, 1):
@@ -162,15 +215,15 @@ def main():
             company = (row.get("company_name") or "").strip()
             msg = build_message(row, sender_name, sender_email, args.subject, template, resume)
             if not args.send:
-                print(f"[DRY RUN {i}] To: {email} | Company: {company} | Subject: {args.subject}")
+                print(f"[DRY RUN {i}] To: {email} | Company: {company} | Subject: {args.subject} | Template: {args.template}")
                 print(msg.get_body(preferencelist=("plain",)).get_content().strip())
                 print(f"Attachment: {resume.name if resume else 'none'}\n---")
-                append_log(args.log, company, email, "dry_run", "preview only; not sent")
+                append_log(args.log, company, email, "dry_run", f"preview only; not sent; template={args.template}")
                 continue
             try:
                 server.send_message(msg)
-                print(f"[{i}/{len(eligible)}] Sent: {email}")
-                append_log(args.log, company, email, "sent", "SMTP accepted message")
+                print(f"[{i}/{len(eligible)}] Sent: {email} ({args.template})")
+                append_log(args.log, company, email, "sent", f"SMTP accepted message; template={args.template}")
                 sent_before.add(email)
             except Exception as e:
                 print(f"[{i}/{len(eligible)}] Failed: {email}: {e}")

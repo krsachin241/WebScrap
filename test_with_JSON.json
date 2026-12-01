@@ -1,0 +1,19 @@
+[
+  {
+    "company_name": "Personal Test",
+    "consent": "yes",
+    "city": "patna",
+    "website": "https://example.com,example.com",
+    "source_url": "https://example.com,example.com",
+    "emails": [
+      "geniusdesk@bebotechnologies.com"
+    ],
+    "phones": [
+
+    ],
+    "contacts": [
+      {
+      }
+    ]
+  }
+]

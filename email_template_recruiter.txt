@@ -1,0 +1,32 @@
+Hello Team,
+
+I have filled in the required details below and attached my resume for your reference.
+
+Name - Sachin Kumar
+
+Mob - +91 8219536331
+
+Mail - krsachin241@gmail.com
+
+Education - B.Tech in Electronics and Communication Engineering (CGPA 8.2, 2026)
+
+Current location - Bengaluru
+
+Preferred location - Gurugram, Banglore, Pune
+
+Current Employer - Qube Cinema (Intern)
+
+Current CTC - 3.6 LPA
+
+Expected - 6 LPA
+
+Experience - 8 Months (Internship since Apr 2026)
+
+Primary Skill - Python, Django, Django REST Framework, PostgreSQL, MySQL, Redis, REST APIs, AWS, Git
+
+Serving Notice period - Yes
+
+LWD - 30 November 2026
+
+Regards
+Sachin Kumar
