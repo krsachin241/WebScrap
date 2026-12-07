@@ -28,7 +28,7 @@ load_dotenv()
 
 
 EMAIL_RE = re.compile(r"^[^\s@]+@[^\s@]+\.[^\s@]+$")
-INPUT_DEFAULT = "companies_with_email.json"
+INPUT_DEFAULT = "test_with_JSON.json"
 LOG_DEFAULT = "email_log.csv"
 
 LOG_FIELDS = ["timestamp_utc", "company_name", "email", "status", "detail"]
@@ -153,7 +153,7 @@ def main():
     ap.add_argument("--input", default=INPUT_DEFAULT, help="Input CSV or JSON path")
     ap.add_argument("--log", default=LOG_DEFAULT, help="Email history CSV")
     ap.add_argument("--send", action="store_true", help="Actually send (otherwise dry-run)")
-    ap.add_argument("--limit", type=int, default=2, help="Maximum emails to send in this run")
+    ap.add_argument("--limit", type=int, default=20, help="Maximum emails to send in this run")
     ap.add_argument("--delay", type=float, default=5, help="Seconds between emails")
     ap.add_argument("--subject", default=os.getenv("EMAIL_SUBJECT", "Introduction"))
     ap.add_argument("--template", default="email_template.txt")
@@ -221,7 +221,16 @@ def main():
                 append_log(args.log, company, email, "dry_run", f"preview only; not sent; template={args.template}")
                 continue
             try:
-                server.send_message(msg)
+                try:
+                    server.send_message(msg)
+                except (smtplib.SMTPServerDisconnected, OSError) as e:
+                    print(f"[{i}/{len(eligible)}] Connection lost ({e}); reconnecting and retrying...")
+                    try:
+                        server.close()
+                    except Exception:
+                        pass
+                    server = connect_smtp(smtp_host, smtp_port, sender_email, smtp_password)
+                    server.send_message(msg)
                 print(f"[{i}/{len(eligible)}] Sent: {email} ({args.template})")
                 append_log(args.log, company, email, "sent", f"SMTP accepted message; template={args.template}")
                 sent_before.add(email)
@@ -232,7 +241,10 @@ def main():
                 time.sleep(max(0, args.delay))
     finally:
         if server:
-            server.quit()
+            try:
+                server.quit()
+            except Exception:
+                server.close()
 
     print(f"Log: {Path(args.log).resolve()}")
 

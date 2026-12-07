@@ -1,15 +1,15 @@
 Hi Team,
 
-I'm Sachin Kumar, a Python/Django developer currently interning at Qube Cinema, and I'd love to bring that experience to {company_name}.
+I'm Sachin Kumar, a Python/Django Backend Developer with 8 months of experience at Qube Cinema. I'd be glad to contribute my skills and experience to your organization.
 
-A few things I've delivered:
-- Cut dashboard latency from 60s to 250ms by optimising Django REST APIs
-- Improved ML efficiency by 12% via multi-core optimization and selective bounding box processing
-- Automated ML training, seat mapping and backups, saving about 40 hours a month
+Highlights:
+- Cut API dashboard latency from 60s to 250ms with Django REST Framework
+- Built a real-time alerting system for camera, playback and ticket issues
+- Automated ML training, seat mapping and backups, saving 40 hours a month
 
-I work with Python, Django/DRF, PostgreSQL, Redis and AWS, have a strong foundation in Data Structures and Algorithms, and am completing my B.Tech (ECE, CGPA 8.2) in 2026.
+Stack: Python, Django/DRF, PostgreSQL, Redis, REST APIs, AWS.
 
-If there's an opening that matches my experience, I'd be glad to connect for a quick 10-minute call. My resume is attached, and I look forward to hearing from you.
+If you have any backend openings, I'd be glad to hear from you. I've attached my resume for your reference.
 
 Best regards,
 Sachin Kumar
