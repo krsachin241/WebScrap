@@ -2840,5 +2840,27 @@
     "phones": [],
     "scraping_status": "no_email_found",
     "consent": "no"
+  },
+  {
+    "company_name": "agentrelay.com",
+    "city": "",
+    "website": "https://agentrelay.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "agentcollect.com",
+    "city": "",
+    "website": "https://www.agentcollect.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "j@agentcollect.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
   }
 ]
