@@ -2862,5 +2862,3595 @@
     "phones": [],
     "scraping_status": "emails_found",
     "consent": "yes"
+  },
+  {
+    "company_name": "agentjam.com",
+    "city": "",
+    "website": "https://agentjam.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "agentmail.to",
+    "city": "",
+    "website": "https://agentmail.to",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "agent@agentmail.to",
+      "mail@agentmail.to",
+      "team@agentmail.to"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "agentphone.ai",
+    "city": "",
+    "website": "https://agentphone.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "agentweb.us",
+    "city": "",
+    "website": "https://www.agentweb.us",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@agentweb.us"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "agentcard.com",
+    "city": "",
+    "website": "https://www.agentcard.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "karen@agentcard.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "agenticfabriq.com",
+    "city": "",
+    "website": "https://www.agenticfabriq.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "agenticlabs.com",
+    "city": "",
+    "website": "https://agenticlabs.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "agentmart.to",
+    "city": "",
+    "website": "https://agentmart.to",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@agentmart.to"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "agentnoon.com",
+    "city": "",
+    "website": "https://agentnoon.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "ageospatial.com",
+    "city": "",
+    "website": "https://ageospatial.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "agilemd.com",
+    "city": "",
+    "website": "https://agilemd.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@agilemd.com",
+      "support@agilemd.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "aglide.com",
+    "city": "",
+    "website": "https://aglide.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "agnost.ai",
+    "city": "",
+    "website": "https://agnost.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "ahazou.com",
+    "city": "",
+    "website": "https://ahazou.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "aiprise.com",
+    "city": "",
+    "website": "https://aiprise.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "aidyhq.com",
+    "city": "",
+    "website": "https://www.aidyhq.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "aikidotechnologies.com",
+    "city": "",
+    "website": "https://www.aikidotechnologies.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@aikidotechnologies.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "ailitrail.com",
+    "city": "",
+    "website": "https://ailitrail.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "aircaps.ai",
+    "city": "",
+    "website": "https://aircaps.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "airfordable.com",
+    "city": "",
+    "website": "http://www.airfordable.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "jobs@airfordable.com",
+      "team@airfordable.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "airgoods.com",
+    "city": "",
+    "website": "https://airgoods.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@airgoods.com",
+      "support@airgoods.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "airweave.ai",
+    "city": "",
+    "website": "https://airweave.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "jobs@airweave.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "airworkhq.com",
+    "city": "",
+    "website": "https://www.airworkhq.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@airworkhq.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "ajaib.co.id",
+    "city": "",
+    "website": "https://www.ajaib.co.id",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "akiflow.com",
+    "city": "",
+    "website": "https://akiflow.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "akkari.io",
+    "city": "",
+    "website": "https://akkari.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "akonlabs.com",
+    "city": "",
+    "website": "https://akonlabs.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@akonlabs.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "aktoria.com",
+    "city": "",
+    "website": "https://aktoria.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "akutehealth.com",
+    "city": "",
+    "website": "https://www.akutehealth.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@akutehealth.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "alaan.com",
+    "city": "",
+    "website": "https://www.alaan.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@alaan.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "getalai.com",
+    "city": "",
+    "website": "https://getalai.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "albaorbital.com",
+    "city": "",
+    "website": "https://www.albaorbital.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "caius.reza@albaorbital.com",
+      "contact@albaorbital.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "albacore.inc",
+    "city": "",
+    "website": "https://www.albacore.inc",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "albiware.com",
+    "city": "",
+    "website": "https://www.albiware.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@albiware.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "meetalder.com",
+    "city": "",
+    "website": "https://meetalder.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@meetalder.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "getaleph.com",
+    "city": "",
+    "website": "https://getaleph.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "alephlab.ai",
+    "city": "",
+    "website": "http://alephlab.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "contact@alephlab.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "alexcodes.app",
+    "city": "",
+    "website": "https://alexcodes.app",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "alga.bio",
+    "city": "",
+    "website": "https://www.alga.bio",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@alga.bio"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "algenbio.com",
+    "city": "",
+    "website": "https://www.algenbio.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@algenbio.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "algotest.in",
+    "city": "",
+    "website": "https://algotest.in",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@algotest.in"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "algolia.com",
+    "city": "",
+    "website": "http://www.algolia.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "alice.tech",
+    "city": "",
+    "website": "https://www.alice.tech",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@alice.tech"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "alinea-invest.com",
+    "city": "",
+    "website": "https://alinea-invest.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@alinea-invest.com",
+      "support@alinea-invest.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "alkera.ai",
+    "city": "",
+    "website": "https://alkera.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "contact@alkera.ai",
+      "security@alkera.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "allia.health",
+    "city": "",
+    "website": "https://allia.health",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "jane@allia.health"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "alloovium.com",
+    "city": "",
+    "website": "https://www.alloovium.com/en",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "no",
+    "excluded_emails": [
+      "privacy@alloovium.com"
+    ]
+  },
+  {
+    "company_name": "useallowance.com",
+    "city": "",
+    "website": "https://useallowance.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@useallowance.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "alloy.app",
+    "city": "",
+    "website": "https://alloy.app",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@alloy.app"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "allus.ai",
+    "city": "",
+    "website": "https://allus.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "contact@allus.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "usealmanac.com",
+    "city": "",
+    "website": "https://usealmanac.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "rohan@usealmanac.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "almond.bot",
+    "city": "",
+    "website": "https://almond.bot",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@almond.bot"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "alokai.com",
+    "city": "",
+    "website": "https://www.alokai.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "alpaca.markets",
+    "city": "",
+    "website": "https://alpaca.markets",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "alpas.ai",
+    "city": "",
+    "website": "https://alpas.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "alphavantage.co",
+    "city": "",
+    "website": "https://www.alphavantage.co",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "alphawatch.ai",
+    "city": "",
+    "website": "https://alphawatch.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "alrighty.me",
+    "city": "",
+    "website": "https://alrighty.me",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@alrighty.me"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "alt-x.co",
+    "city": "",
+    "website": "https://alt-x.co",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "altair-health.com",
+    "city": "",
+    "website": "https://www.altair-health.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "alterauth.com",
+    "city": "",
+    "website": "https://alterauth.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "altur.io",
+    "city": "",
+    "website": "https://altur.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "careers@altur.io"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "alunadata.com",
+    "city": "",
+    "website": "https://alunadata.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "amalinvest.com",
+    "city": "",
+    "website": "https://amalinvest.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "ambient.ai",
+    "city": "",
+    "website": "https://ambient.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "sales@ambient.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "ambition.com",
+    "city": "",
+    "website": "https://ambition.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "amboras.com",
+    "city": "",
+    "website": "https://amboras.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@amboras.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "ambral.com",
+    "city": "",
+    "website": "https://www.ambral.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "amerahealthsolutions.com",
+    "city": "",
+    "website": "https://amerahealthsolutions.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "careers@amerahealthsolutions.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "amika.dev",
+    "city": "",
+    "website": "https://www.amika.dev",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "aminoanalytica.com",
+    "city": "",
+    "website": "https://www.aminoanalytica.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "ampup.io",
+    "city": "",
+    "website": "https://ampup.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "help@ampup.io",
+      "info@ampup.io",
+      "sales@ampup.io"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "ample.computer",
+    "city": "",
+    "website": "https://ample.computer",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "amplitude.com",
+    "city": "",
+    "website": "https://amplitude.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "devex@amplitude.com",
+      "sales@amplitude.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "anakin.io",
+    "city": "",
+    "website": "https://anakin.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@anakin.io"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "getanana.com",
+    "city": "",
+    "website": "https://getanana.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "ananya.health",
+    "city": "",
+    "website": "https://www.ananya.health",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hi@ananya.health"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "anara.com",
+    "city": "",
+    "website": "https://anara.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "sales@anara.com",
+      "support@anara.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "ancanaliving.com",
+    "city": "",
+    "website": "https://ancanaliving.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@ancanaliving.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "getanchor.co",
+    "city": "",
+    "website": "https://getanchor.co",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@getanchor.co"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "useandco.com",
+    "city": "",
+    "website": "http://www.useandco.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "andiai.com",
+    "city": "",
+    "website": "https://andiai.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello+sales@andiai.com",
+      "hello@andiai.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "andonlabs.com",
+    "city": "",
+    "website": "https://andonlabs.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "andromedasurgical.com",
+    "city": "",
+    "website": "http://www.andromedasurgical.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "with-andy.com",
+    "city": "",
+    "website": "https://with-andy.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@with-andy.com",
+      "support@with-andy.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "anfin.vn",
+    "city": "",
+    "website": "https://anfin.vn",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@anfin.vn"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "anglehealth.com",
+    "city": "",
+    "website": "https://www.anglehealth.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hi@anglehealth.com",
+      "members@anglehealth.com",
+      "providers@anglehealth.com",
+      "sales@anglehealth.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "animaapp.com",
+    "city": "",
+    "website": "https://www.animaapp.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "copyright@animaapp.com",
+      "sales@animaapp.com",
+      "support@animaapp.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "anjuna.io",
+    "city": "",
+    "website": "https://www.anjuna.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "anniecannons.com",
+    "city": "",
+    "website": "https://www.anniecannons.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "answerthis.io",
+    "city": "",
+    "website": "https://answerthis.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@answerthis.io"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "anthrogen.com",
+    "city": "",
+    "website": "https://anthrogen.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@anthrogen.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "antigen.sh",
+    "city": "",
+    "website": "https://antigen.sh",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@antigen.sh"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "antinuous.com",
+    "city": "",
+    "website": "https://www.antinuous.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "anto.bio",
+    "city": "",
+    "website": "https://www.anto.bio",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "arvid@anto.bio",
+      "david@anto.bio",
+      "founders@anto.bio"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "antropi.world",
+    "city": "",
+    "website": "https://www.antropi.world",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "anyalpha.ai",
+    "city": "",
+    "website": "https://anyalpha.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "jerry@anyalpha.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "anylist.com",
+    "city": "",
+    "website": "https://www.anylist.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "team@anylist.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "anywhere.fenn.chat",
+    "city": "",
+    "website": "http://anywhere.fenn.chat",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "aperohealth.com",
+    "city": "",
+    "website": "https://www.aperohealth.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@aperohealth.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "apolink.space",
+    "city": "",
+    "website": "https://apolink.space",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "apollofirst.xyz",
+    "city": "",
+    "website": "https://www.apollofirst.xyz",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "talent@apollofirst.xyz"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "apollographql.com",
+    "city": "",
+    "website": "http://apollographql.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "apollo.io",
+    "city": "",
+    "website": "https://www.apollo.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "apolloatomics.com",
+    "city": "",
+    "website": "https://apolloatomics.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "apolloshield.com",
+    "city": "",
+    "website": "https://www.apolloshield.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@apolloshield.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "apoxy.dev",
+    "city": "",
+    "website": "https://apoxy.dev",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@apoxy.dev",
+      "sales@apoxy.dev"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "apozy.com",
+    "city": "",
+    "website": "https://www.apozy.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "appx.co.in",
+    "city": "",
+    "website": "https://appx.co.in",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "sameer@appx.co.in"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "ae-dyn.com",
+    "city": "",
+    "website": "https://www.ae-dyn.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "contact@ae-dyn.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "appliedkinetics.ai",
+    "city": "",
+    "website": "https://appliedkinetics.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "aptdeco.com",
+    "city": "",
+    "website": "https://www.aptdeco.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "apten.ai",
+    "city": "",
+    "website": "https://www.apten.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@apten.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "apurata.com",
+    "city": "",
+    "website": "https://apurata.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "investwithaqua.com",
+    "city": "",
+    "website": "https://www.investwithaqua.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@investwithaqua.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "aquavoice.com",
+    "city": "",
+    "website": "https://aquavoice.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@aquavoice.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "aquashieldai.com",
+    "city": "",
+    "website": "https://aquashieldai.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@aquashieldai.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "aragorn.ai",
+    "city": "",
+    "website": "https://www.aragorn.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "aravolta.com",
+    "city": "",
+    "website": "https://www.aravolta.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "arbital.xyz",
+    "city": "",
+    "website": "https://www.arbital.xyz",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "archal.ai",
+    "city": "",
+    "website": "https://www.archal.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@archal.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "archbee.com",
+    "city": "",
+    "website": "https://www.archbee.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "sales@archbee.com",
+      "support@archbee.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "archgen.tech",
+    "city": "",
+    "website": "https://www.archgen.tech",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hari@archgen.tech",
+      "naveen@archgen.tech"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "archilabs.ai",
+    "city": "",
+    "website": "https://archilabs.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "archil.com",
+    "city": "",
+    "website": "https://archil.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "sales@archil.com",
+      "security@archil.com",
+      "support@archil.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes",
+    "excluded_emails": [
+      "abuse@archil.com",
+      "legalnotices@archil.com",
+      "privacy@archil.com"
+    ]
+  },
+  {
+    "company_name": "archon.inc",
+    "city": "",
+    "website": "https://archon.inc",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "arcimus.com",
+    "city": "",
+    "website": "https://www.arcimus.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hussein@arcimus.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "arctic.health",
+    "city": "",
+    "website": "https://arctic.health",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "ardentech.ai",
+    "city": "",
+    "website": "https://ardentech.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@ardentech.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "tryardent.com",
+    "city": "",
+    "website": "https://tryardent.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "aren.com",
+    "city": "",
+    "website": "https://www.aren.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@aren.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "aresindustries.com",
+    "city": "",
+    "website": "https://aresindustries.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "careers@aresindustries.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "argalabs.com",
+    "city": "",
+    "website": "https://www.argalabs.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "argil.ai",
+    "city": "",
+    "website": "https://www.argil.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "argon-ai.com",
+    "city": "",
+    "website": "https://www.argon-ai.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "argument.xyz",
+    "city": "",
+    "website": "https://argument.xyz",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "contact@argument.xyz"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "ariglad.com",
+    "city": "",
+    "website": "https://www.ariglad.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@ariglad.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "arini.ai",
+    "city": "",
+    "website": "https://www.arini.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "arintra.com",
+    "city": "",
+    "website": "https://www.arintra.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@arintra.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "arketa.com",
+    "city": "",
+    "website": "https://arketa.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@arketa.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "armature.tech",
+    "city": "",
+    "website": "https://armature.tech",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "contact@armature.tech",
+      "founders@armature.tech"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "armorerlabs.com",
+    "city": "",
+    "website": "https://armorerlabs.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "security@armorerlabs.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "arpari.com",
+    "city": "",
+    "website": "https://www.arpari.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@arpari.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "arpio.io",
+    "city": "",
+    "website": "https://arpio.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@arpio.io",
+      "security@arpio.io"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "arraylabs.io",
+    "city": "",
+    "website": "https://www.arraylabs.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "artie.com",
+    "city": "",
+    "website": "https://www.artie.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "artifact.engineer",
+    "city": "",
+    "website": "https://www.artifact.engineer",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "careers@artifact.engineer",
+      "info@artifact.engineer"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "societies.ai",
+    "city": "",
+    "website": "https://societies.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "artil.ai",
+    "city": "",
+    "website": "https://artil.ai/connect",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "alex@artil.ai",
+      "ava@agents.artil.ai",
+      "eve@agents.artil.ai",
+      "support@artil.ai",
+      "vlad@artil.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "artillery.io",
+    "city": "",
+    "website": "https://www.artillery.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@artillery.io"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "artisan.co",
+    "city": "",
+    "website": "https://artisan.co/?utm_source=ycombinator",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "artosai.com",
+    "city": "",
+    "website": "https://www.artosai.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "careers@artosai.com",
+      "info@artosai.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "arva.ai",
+    "city": "",
+    "website": "https://www.arva.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "press@arva.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "arzana.com",
+    "city": "",
+    "website": "https://www.arzana.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "asakana.co",
+    "city": "",
+    "website": "https://www.asakana.co",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "ascenix.co",
+    "city": "",
+    "website": "https://www.ascenix.co",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "owen@ascenix.co",
+      "support@ascenix.co"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "asendia.ai",
+    "city": "",
+    "website": "https://asendia.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "connect@asendia.ai",
+      "sarah@asendia.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "asha.health",
+    "city": "",
+    "website": "https://asha.health",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@asha.health",
+      "info@asha.health"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "ashbyhq.com",
+    "city": "",
+    "website": "https://www.ashbyhq.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@ashbyhq.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes",
+    "excluded_emails": [
+      "privacy@ashbyhq.com"
+    ]
+  },
+  {
+    "company_name": "ashr.io",
+    "city": "",
+    "website": "https://ashr.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@ashr.io",
+      "rohan@ashr.io"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "aside.com",
+    "city": "",
+    "website": "https://aside.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "jun@aside.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "asim-group.com",
+    "city": "",
+    "website": "https://www.asim-group.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "tryasimov.ai",
+    "city": "",
+    "website": "https://tryasimov.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@tryasimov.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "soundkins.com",
+    "city": "",
+    "website": "https://soundkins.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "aspect.inc",
+    "city": "",
+    "website": "https://aspect.inc",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@aspect.inc"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "aspireapp.com",
+    "city": "",
+    "website": "https://aspireapp.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "singapore-dpo@aspireapp.com",
+      "support@aspireapp.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "aspora.com",
+    "city": "",
+    "website": "https://aspora.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "help@aspora.com",
+      "press@aspora.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "assemble.ai",
+    "city": "",
+    "website": "https://www.assemble.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "careers@assemble.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "assembly.com",
+    "city": "",
+    "website": "https://www.assembly.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "assemblyhoa.com",
+    "city": "",
+    "website": "https://assemblyhoa.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "complaints@assemblyhoa.com",
+      "hello@assemblyhoa.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "assemblyai.com",
+    "city": "",
+    "website": "https://www.assemblyai.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "asterlab.ai",
+    "city": "",
+    "website": "https://www.asterlab.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@asterlab.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "asterlinetrading.com",
+    "city": "",
+    "website": "https://asterlinetrading.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "asteroid.ai",
+    "city": "",
+    "website": "https://asteroid.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "astor.app",
+    "city": "",
+    "website": "https://astor.app",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@astor.app",
+      "press@astor.app",
+      "support@astor.app"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "tryastraea.com",
+    "city": "",
+    "website": "https://tryastraea.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "astroenergy.ai",
+    "city": "",
+    "website": "https://www.astroenergy.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "astromecha.co",
+    "city": "",
+    "website": "https://astromecha.co",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@astromecha.co"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "withasync.com",
+    "city": "",
+    "website": "https://withasync.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@withasync.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "athenahq.ai",
+    "city": "",
+    "website": "https://www.athenahq.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "careers@athenahq.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "atlascard.com",
+    "city": "",
+    "website": "https://atlascard.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@atlascard.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "atlasdiscovery.bio",
+    "city": "",
+    "website": "https://atlasdiscovery.bio",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "atlia.com",
+    "city": "",
+    "website": "https://www.atlia.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@atlia.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "atlog.ai",
+    "city": "",
+    "website": "https://atlog.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "atob.com",
+    "city": "",
+    "website": "https://atob.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "atomarine.co",
+    "city": "",
+    "website": "https://atomarine.co",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@atomarine.co"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "atomicvest.com",
+    "city": "",
+    "website": "https://www.atomicvest.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "mediainquiries@atomicvest.com",
+      "partnerships@atomicvest.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "atrisa.ai",
+    "city": "",
+    "website": "https://atrisa.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "careers@atrisa.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "attack.capital",
+    "city": "",
+    "website": "https://attack.capital",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "joinattain.com",
+    "city": "",
+    "website": "https://joinattain.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "attunehq.com",
+    "city": "",
+    "website": "https://attunehq.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "partial_or_pages_blocked_no_email",
+    "consent": "no"
+  },
+  {
+    "company_name": "attunement.ai",
+    "city": "",
+    "website": "http://attunement.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "partners@attunement.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "atum.works",
+    "city": "",
+    "website": "https://atum.works",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "aucert.ai",
+    "city": "",
+    "website": "https://www.aucert.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "getauctor.com",
+    "city": "",
+    "website": "https://getauctor.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "audora.art",
+    "city": "",
+    "website": "https://audora.art",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "audun.co",
+    "city": "",
+    "website": "https://audun.co",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "augmentinc.co",
+    "city": "",
+    "website": "https://augmentinc.co",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@augmentinc.co"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "auravision.ai",
+    "city": "",
+    "website": "https://auravision.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "aurabeattech.com",
+    "city": "",
+    "website": "https://www.aurabeattech.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "sales@aurabeattech.com",
+      "support@aurabeattech.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "aurelian.com",
+    "city": "",
+    "website": "https://www.aurelian.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "auricle.com",
+    "city": "",
+    "website": "https://auricle.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@auricle.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "aurorincad.com",
+    "city": "",
+    "website": "https://aurorincad.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "partial_or_pages_blocked_no_email",
+    "consent": "no"
+  },
+  {
+    "company_name": "authologic.com",
+    "city": "",
+    "website": "https://authologic.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "autocomputer.ai",
+    "city": "",
+    "website": "https://www.autocomputer.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "autopallet.bot",
+    "city": "",
+    "website": "https://autopallet.bot",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "autositu.com",
+    "city": "",
+    "website": "https://autositu.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "runautomat.com",
+    "city": "",
+    "website": "https://www.runautomat.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "automax.ai",
+    "city": "",
+    "website": "https://automax.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "automorphic.ai",
+    "city": "",
+    "website": "https://automorphic.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "autoresearch.inc",
+    "city": "",
+    "website": "https://autoresearch.inc",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "autosana.ai",
+    "city": "",
+    "website": "https://autosana.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "autostep.ai",
+    "city": "",
+    "website": "https://autostep.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "useautumn.com",
+    "city": "",
+    "website": "https://useautumn.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "autumnlabs.io",
+    "city": "",
+    "website": "https://www.autumnlabs.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "useauxos.com",
+    "city": "",
+    "website": "https://www.useauxos.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "avallon.ai",
+    "city": "",
+    "website": "https://www.avallon.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "avelishealth.com",
+    "city": "",
+    "website": "https://avelishealth.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@avelishealth.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "aventindustrial.com",
+    "city": "",
+    "website": "https://www.aventindustrial.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@aventindustrial.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "averyiq.com",
+    "city": "",
+    "website": "https://averyiq.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "helloaviary.ai",
+    "city": "",
+    "website": "http://www.helloaviary.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "aviator.co",
+    "city": "",
+    "website": "https://aviator.co",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@aviator.co"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "aviern.com",
+    "city": "",
+    "website": "https://aviern.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@aviern.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "avina.io",
+    "city": "",
+    "website": "https://avina.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@avina.io"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "aviro.ai",
+    "city": "",
+    "website": "https://www.aviro.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "avironactive.com",
+    "city": "",
+    "website": "https://www.avironactive.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@avironactive.com",
+      "info@avironactive.com",
+      "support@avironactive.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "avo.app",
+    "city": "",
+    "website": "https://www.avo.app",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hi@avo.app"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "avoca.ai",
+    "city": "",
+    "website": "https://www.avoca.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@avoca.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "avocasystems.com",
+    "city": "",
+    "website": "https://avocasystems.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@avocasystems.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "avocadopos.com",
+    "city": "",
+    "website": "https://avocadopos.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@avocadopos.com",
+      "support@avocadopos.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "avoice.co",
+    "city": "",
+    "website": "https://avoice.co",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@avoice.co"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "getavora.ai",
+    "city": "",
+    "website": "https://www.getavora.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "avoutcapital.com",
+    "city": "",
+    "website": "https://www.avoutcapital.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "awesomic.com",
+    "city": "",
+    "website": "https://www.awesomic.com/?ref=yc",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "awtomic.com",
+    "city": "",
+    "website": "https://www.awtomic.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "careers@awtomic.com",
+      "sales@awtomic.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "helloaxel.com",
+    "city": "",
+    "website": "https://helloaxel.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "axiom.ai",
+    "city": "",
+    "website": "https://axiom.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@axiom.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "axiomat.com",
+    "city": "",
+    "website": "https://www.axiomat.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "axle.insure",
+    "city": "",
+    "website": "https://axle.insure",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "axlehealth.com",
+    "city": "",
+    "website": "https://www.axlehealth.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "axolo.co",
+    "city": "",
+    "website": "https://axolo.co",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "arthur@axolo.co"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "axonnic.com",
+    "city": "",
+    "website": "https://www.axonnic.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@axonnic.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "axross.co",
+    "city": "",
+    "website": "https://www.axross.co",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@axross.co"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "azalearobotics.com",
+    "city": "",
+    "website": "https://azalearobotics.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@azalearobotics.com",
+      "info@azalearobotics.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "bik.ai",
+    "city": "",
+    "website": "https://bik.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "bios.health",
+    "city": "",
+    "website": "https://www.bios.health",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "careers@bios.health",
+      "info@bios.health",
+      "partnerships@bios.health"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "backdropagent.com",
+    "city": "",
+    "website": "https://www.backdropagent.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@backdropagent.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "backerkit.com",
+    "city": "",
+    "website": "https://backerkit.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "getbalance.ai",
+    "city": "",
+    "website": "https://getbalance.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "getbalance.com",
+    "city": "",
+    "website": "https://www.getbalance.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "ballerine.com",
+    "city": "",
+    "website": "http://www.ballerine.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "partners@ballerine.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "withbanner.com",
+    "city": "",
+    "website": "https://withbanner.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "getbaraka.com",
+    "city": "",
+    "website": "https://www.getbaraka.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "basalt.space",
+    "city": "",
+    "website": "https://basalt.space",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "basedash.com",
+    "city": "",
+    "website": "https://www.basedash.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "basepilot.com",
+    "city": "",
+    "website": "https://www.basepilot.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "baserun.ai",
+    "city": "",
+    "website": "https://baserun.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "baubap.com",
+    "city": "",
+    "website": "https://www.baubap.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "contacto@baubap.com",
+      "marcela@baubap.com",
+      "une@baubap.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "baymachines.com",
+    "city": "",
+    "website": "https://baymachines.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "sales@baymachines.com",
+      "support@baymachines.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "bayesimpact.org",
+    "city": "",
+    "website": "http://bayesimpact.org",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "careers@bayesimpact.org"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "bayworks.app",
+    "city": "",
+    "website": "https://bayworks.app",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@bayworks.app"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "beaconhealth.ai",
+    "city": "",
+    "website": "https://www.beaconhealth.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "careers@beaconhealth.ai",
+      "support@beaconhealth.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "beam.cloud",
+    "city": "",
+    "website": "https://beam.cloud",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "partial_or_pages_blocked_no_email",
+    "consent": "no"
+  },
+  {
+    "company_name": "bear.inc",
+    "city": "",
+    "website": "https://bear.inc",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@bear.inc"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "beau.to",
+    "city": "",
+    "website": "https://beau.to",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@beau.to"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "beebettor.com",
+    "city": "",
+    "website": "https://beebettor.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "beesafe.ai",
+    "city": "",
+    "website": "https://beesafe.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "beglaubigt.de",
+    "city": "",
+    "website": "https://beglaubigt.de/en-us",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@beglaubigt.de"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "trybeluga.ai",
+    "city": "",
+    "website": "https://www.trybeluga.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "belvedir.ai",
+    "city": "",
+    "website": "https://belvedir.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@belvedir.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "bemlo.com",
+    "city": "",
+    "website": "https://www.bemlo.com/en",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "info@bemlo.com",
+      "jim@bemlo.com",
+      "peter@bemlo.com",
+      "philip@bemlo.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "benchify.com",
+    "city": "",
+    "website": "https://www.benchify.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "benchling.com",
+    "city": "",
+    "website": "http://benchling.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "inquiries@benchling.com",
+      "press@benchling.com",
+      "support@benchling.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "benepass.com",
+    "city": "",
+    "website": "https://www.benepass.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "meetbenson.com",
+    "city": "",
+    "website": "https://www.meetbenson.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "onbento.com",
+    "city": "",
+    "website": "https://www.onbento.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@onbento.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "bernardhq.com",
+    "city": "",
+    "website": "https://bernardhq.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "berryai.com",
+    "city": "",
+    "website": "https://berryai.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "sales@berryai.com",
+      "support@berryai.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "besimple.ai",
+    "city": "",
+    "website": "https://besimple.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "better-auth.com",
+    "city": "",
+    "website": "https://better-auth.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "beyond-aero.com",
+    "city": "",
+    "website": "https://www.beyond-aero.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "trybezel.com",
+    "city": "",
+    "website": "https://www.trybezel.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "kashyap@trybezel.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "heybiblo.com",
+    "city": "",
+    "website": "https://www.heybiblo.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@heybiblo.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "usebidflow.com",
+    "city": "",
+    "website": "https://usebidflow.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "team@usebidflow.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "bild.ai",
+    "city": "",
+    "website": "https://www.bild.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "contact@bild.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "billiontoone.com",
+    "city": "",
+    "website": "https://www.billiontoone.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "thebillow.ai",
+    "city": "",
+    "website": "https://thebillow.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "ai@thebillow.ai",
+      "joan@thebillow.ai",
+      "support@thebillow.ai"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes",
+    "excluded_emails": [
+      "privacy@thebillow.ai"
+    ]
+  },
+  {
+    "company_name": "getbinks.com",
+    "city": "",
+    "website": "https://getbinks.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@getbinks.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "biodelivera.com",
+    "city": "",
+    "website": "https://biodelivera.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "biorender.com",
+    "city": "",
+    "website": "https://www.biorender.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@biorender.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "getbiostack.com",
+    "city": "",
+    "website": "https://www.getbiostack.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "team@getbiostack.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "biobot.io",
+    "city": "",
+    "website": "http://biobot.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "biocartesian.com",
+    "city": "",
+    "website": "https://www.biocartesian.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "projects@biocartesian.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "biodock.ai",
+    "city": "",
+    "website": "https://www.biodock.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "biomes.co",
+    "city": "",
+    "website": "https://biomes.co",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@biomes.co"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "birchbiosciences.com",
+    "city": "",
+    "website": "http://www.birchbiosciences.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "bird.com",
+    "city": "",
+    "website": "http://bird.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@bird.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "getbirdie.io",
+    "city": "",
+    "website": "https://www.getbirdie.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "bitboard.work",
+    "city": "",
+    "website": "https://bitboard.work",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@bitboard.work"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "bitmovin.com",
+    "city": "",
+    "website": "http://bitmovin.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "bitrig.com",
+    "city": "",
+    "website": "https://bitrig.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "contact@bitrig.com",
+      "support@bitrig.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "bitrise.io",
+    "city": "",
+    "website": "https://bitrise.io",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "getbits.app",
+    "city": "",
+    "website": "https://www.getbits.app",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@getbits.app"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "bitstack-app.com",
+    "city": "",
+    "website": "https://www.bitstack-app.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@bitstack-app.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "bizmark.ai",
+    "city": "",
+    "website": "https://bizmark.ai",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "usebizzy.com",
+    "city": "",
+    "website": "https://www.usebizzy.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "blacksmith.sh",
+    "city": "",
+    "website": "https://blacksmith.sh",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "contact@blacksmith.sh",
+      "hello@blacksmith.sh",
+      "support@blacksmith.sh"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "blank.bio",
+    "city": "",
+    "website": "http://blank.bio",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "partial_or_pages_blocked_no_email",
+    "consent": "no"
+  },
+  {
+    "company_name": "blaze.money",
+    "city": "",
+    "website": "https://blaze.money",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "founders@blaze.money",
+      "hello@blaze.money"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "withblaze.app",
+    "city": "",
+    "website": "https://withblaze.app",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "blee.com",
+    "city": "",
+    "website": "https://www.blee.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "security@blee.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "blindpay.com",
+    "city": "",
+    "website": "https://blindpay.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "website_unavailable_or_blocked",
+    "consent": "no"
+  },
+  {
+    "company_name": "blink.new",
+    "city": "",
+    "website": "https://blink.new",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@blink.new"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "blinka.co",
+    "city": "",
+    "website": "https://blinka.co",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "support@blinka.co"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "blissway.com",
+    "city": "",
+    "website": "https://www.blissway.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@blissway.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
+  },
+  {
+    "company_name": "blitznocode.com",
+    "city": "",
+    "website": "https://www.blitznocode.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "blixo.com",
+    "city": "",
+    "website": "https://blixo.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_email_found",
+    "consent": "no"
+  },
+  {
+    "company_name": "bloomapp.com",
+    "city": "",
+    "website": "https://bloomapp.com",
+    "source_url": "https://gethiredmail.xyz/yc",
+    "emails": [
+      "hello@bloomapp.com"
+    ],
+    "phones": [],
+    "scraping_status": "emails_found",
+    "consent": "yes"
   }
 ]

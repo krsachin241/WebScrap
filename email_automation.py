@@ -28,7 +28,7 @@ load_dotenv()
 
 
 EMAIL_RE = re.compile(r"^[^\s@]+@[^\s@]+\.[^\s@]+$")
-INPUT_DEFAULT = "test_with_JSON.json"
+INPUT_DEFAULT = "companies_with_email.json"
 LOG_DEFAULT = "email_log.csv"
 
 LOG_FIELDS = ["timestamp_utc", "company_name", "email", "status", "detail"]
@@ -153,7 +153,7 @@ def main():
     ap.add_argument("--input", default=INPUT_DEFAULT, help="Input CSV or JSON path")
     ap.add_argument("--log", default=LOG_DEFAULT, help="Email history CSV")
     ap.add_argument("--send", action="store_true", help="Actually send (otherwise dry-run)")
-    ap.add_argument("--limit", type=int, default=20, help="Maximum emails to send in this run")
+    ap.add_argument("--limit", type=int, default=190, help="Maximum emails to send in this run")
     ap.add_argument("--delay", type=float, default=5, help="Seconds between emails")
     ap.add_argument("--subject", default=os.getenv("EMAIL_SUBJECT", "Introduction"))
     ap.add_argument("--template", default="email_template.txt")
