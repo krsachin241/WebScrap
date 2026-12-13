@@ -28,7 +28,7 @@ load_dotenv()
 
 
 EMAIL_RE = re.compile(r"^[^\s@]+@[^\s@]+\.[^\s@]+$")
-INPUT_DEFAULT = "companies_with_email.json"
+INPUT_DEFAULT = "test_with_JSON.json"
 LOG_DEFAULT = "email_log.csv"
 
 LOG_FIELDS = ["timestamp_utc", "company_name", "email", "status", "detail"]

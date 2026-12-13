@@ -6452,5 +6452,55 @@
     "phones": [],
     "scraping_status": "emails_found",
     "consent": "yes"
+  },
+  {
+    "company_name": "Solution Engineering",
+    "city": "",
+    "website": "",
+    "source_url": "https://job-boards.greenhouse.io/superapp",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_website",
+    "consent": "no"
+  },
+  {
+    "company_name": "Engineering New Grads",
+    "city": "",
+    "website": "",
+    "source_url": "https://job-boards.greenhouse.io/superapp",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_website",
+    "consent": "no"
+  },
+  {
+    "company_name": "Infra Engineering",
+    "city": "",
+    "website": "",
+    "source_url": "https://job-boards.greenhouse.io/superapp",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_website",
+    "consent": "no"
+  },
+  {
+    "company_name": "Product Engineering",
+    "city": "",
+    "website": "",
+    "source_url": "https://job-boards.greenhouse.io/superapp",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_website",
+    "consent": "no"
+  },
+  {
+    "company_name": "Office of the CEO",
+    "city": "",
+    "website": "",
+    "source_url": "https://job-boards.greenhouse.io/superapp",
+    "emails": [],
+    "phones": [],
+    "scraping_status": "no_website",
+    "consent": "no"
   }
 ]
